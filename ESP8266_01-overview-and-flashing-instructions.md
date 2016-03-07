@@ -20,6 +20,9 @@ The board has two modes:
 
 There are many description out there on how to select the two modes described above. However most of them did not work for me. Below I describe the setups that worked for me.  
 
+## Pinout 
+![ESP8266-01 flash mode](images/esp8266-01.png)
+
 ## Entering Flash Mode
 ![ESP8266-01 flash mode](images/esp8266-01-flashing.png)
 
@@ -43,6 +46,8 @@ To flash the [NodeMCU firmware](https://github.com/nodemcu/nodemcu-firmware), I 
 
 # Normal Operation Mode
 Difference to flash mode is, that GPIO0 is now on high state:
+
+![ESP8266-01 flash mode](images/esp8266-01-std.png)
 
 | ESP8266-01 PIN  | Conect to |
 | ------------- | ------------- |
