@@ -1,15 +1,26 @@
 # ESP8266-01
 
 ## Overview 
-The ESP8266-01 is a very cheap (<3 EUR) and tiny board you can use in your projects to get WIFI/Internet connectivity. 
+The ESP8266-01 is a very cheap (<3 EUR) and tiny board you can use in your projects to get WIFI/Internet connectivity. This is the smallest available board of the ESP8266 board series. 
 
+Technical details:
+  * features Espressif Systems ESP8266 SoC, which includes 32Bit RISC CPU with WiFi and full TCP/IP stack
+  * Supports staion and access point mode 
+  * 512Kbit flash memory
+  * 8 pin header on board
+  * low power consumption
+  * 2 GPIOs 
+  * ... [go to the ESP8266 wiki for more information](https://github.com/esp8266/esp8266-wiki/wiki)
+
+The default firmware is rather simple and uses AT-commands to set up the chip. Using the [NodeMCU firmware](https://github.com/jandelgado/NodeMCU/blob/master/README.md), the chip can be programmed in Lua, which comes along with useful libraries (e.g. u8g, ws2812, etc.). 
+ 
 The board has two modes: 
   * a normal mode where it answers your requests or runs a Lua application
   * a flashing mode which allows to flash a new firmware on the board.
 
 There are many description out there on how to select the two modes described above. However most of them did not work for me. Below I describe the setups that worked for me.  
 
-## Flash Mode
+## Entering Flash Mode
 | ESP8266-01 PIN  | Conect to |
 | ------------- | ------------- |
 | RX            | TX |
