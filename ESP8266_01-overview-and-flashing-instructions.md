@@ -21,6 +21,8 @@ The board has two modes:
 There are many description out there on how to select the two modes described above. However most of them did not work for me. Below I describe the setups that worked for me.  
 
 ## Entering Flash Mode
+![ESP8266-01 flash mode](images/esp8266-01-flashing.png)
+
 | ESP8266-01 PIN  | Conect to |
 | ------------- | ------------- |
 | RX            | TX |
