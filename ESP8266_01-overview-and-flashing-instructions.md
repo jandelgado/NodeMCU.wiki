@@ -26,7 +26,7 @@ There are many description out there on how to select the two modes described ab
 ## Entering Flash Mode
 ![ESP8266-01 flash mode](images/esp8266-01-flashing.png)
 
-| ESP8266-01 PIN  | Conect to |
+| ESP8266-01 PIN  | Connect to |
 | ------------- | ------------- |
 | RX            | TX |
 | TX            | RX  |
@@ -49,7 +49,7 @@ Difference to flash mode is, that GPIO0 is now on high state:
 
 ![ESP8266-01 flash mode](images/esp8266-01-std.png)
 
-| ESP8266-01 PIN  | Conect to |
+| ESP8266-01 PIN  | Connect to |
 | ------------- | ------------- |
 | RX            | TX |
 | TX            | RX  |
@@ -61,4 +61,4 @@ Difference to flash mode is, that GPIO0 is now on high state:
 
 
 ## Problems with FTDI232 USB to serial board
-With my FTDI232 board I encountered the problem, that the flashing process always stopped after 7% at address 0x00007000. After I did some research, that seems to be a problem with the FTDI232 board. I found out that setting the ESP_FLASH_BLOCK constant to a smaller value (e.g. 64) solves the problem (you have to modify the source).
+With my FTDI232 board I encountered the problem, that the flashing process always stopped after 7% at address 0x00007000. After I did some research, that seems to be a problem with the FTDI232 board. I found out that setting the ESP_FLASH_BLOCK constant to a smaller value (e.g. 64) solves the problem (see my repository for a patched version of esptool).
