@@ -63,5 +63,10 @@ Difference to flash mode is, that GPIO0 is now on high state:
 
 
 ## Problems with FTDI232 USB to serial board
-With my FTDI232 board I encountered the problem, that the flashing process always stopped after 7% at address 0x00007000. After I did some research, that seems to be a problem with the FTDI232 board (ESP8266 had it's own power supply). I found out that setting the ESP_FLASH_BLOCK constant to a smaller value (e.g. 64) solves the problem (see my repository for a patched version of esptool). 
+With my FTDI232 board I encountered the problem, that the flashing process always stopped after 7% at address 0x00007000. After I did some research, that seems to be a problem with the FTDI232 board (note: ESP8266 had it's own power supply during flashing). I found out that setting the ESP_FLASH_BLOCK constant to a smaller value (e.g. 64) solves the problem (see my repository for a patched version of esptool). 
+
+Update 10/2016:
+  * one of my FTDI232RL board is not able to flash the ESP8266-01 at all (not even with changed flash block sizes). An identical FTDI232RL boards runs without problems.
+  * flashing was also successful with a PL2303 based usb-to-serial adapter
+
 
