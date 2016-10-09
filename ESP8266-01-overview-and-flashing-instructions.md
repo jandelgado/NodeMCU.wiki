@@ -40,6 +40,8 @@ To enable flash/bootloader mode, GPIO0 must be connected to GND during startup.
 
 Note that the board operates at 3.3 Volts and therefore you might need a level shifter if you are going to connect it to 5V sources.
 
+An usb-to-serial adapter often can not supply enough power for the ESP8266. Consider connecting the ESP8266 VCC and GND pins to an external power supply (3.3V).
+
 ## Flashing with esptool
 To flash the [NodeMCU firmware](https://github.com/nodemcu/nodemcu-firmware), I used the [esptool, available here](https://github.com/themadinventor/esptool).  
 ```
@@ -53,8 +55,8 @@ Difference to flash mode is, that GPIO0 is now on high state:
 
 | ESP8266-01 PIN  | Connect to |
 | ------------- | ------------- |
-| RX            | TX |
-| TX            | RX  |
+| RX            | TX (optional)|
+| TX            | RX (optional)|
 | GND           | GND  |
 | VCC           | VCC (3.3V) |
 | GPIO0         | to VCC with 1K Resistor  |
