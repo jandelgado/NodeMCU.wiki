@@ -23,7 +23,9 @@ There are many description out there on how to select the two modes described ab
 ## Pinout 
 ![ESP8266-01 flash mode](images/esp8266-01.png)
 
-## Entering Flash Mode
+## Entering Flash Mode (aka bootloader mode)
+To enable flash/bootloader mode, GPIO0 must be connected to GND during startup.
+
 ![ESP8266-01 flash mode](images/esp8266-01-flashing.png)
 
 | ESP8266-01 PIN  | Connect to |
@@ -61,4 +63,5 @@ Difference to flash mode is, that GPIO0 is now on high state:
 
 
 ## Problems with FTDI232 USB to serial board
-With my FTDI232 board I encountered the problem, that the flashing process always stopped after 7% at address 0x00007000. After I did some research, that seems to be a problem with the FTDI232 board. I found out that setting the ESP_FLASH_BLOCK constant to a smaller value (e.g. 64) solves the problem (see my repository for a patched version of esptool).
+With my FTDI232 board I encountered the problem, that the flashing process always stopped after 7% at address 0x00007000. After I did some research, that seems to be a problem with the FTDI232 board (ESP8266 had it's own power supply). I found out that setting the ESP_FLASH_BLOCK constant to a smaller value (e.g. 64) solves the problem (see my repository for a patched version of esptool). 
+
